@@ -1,67 +1,38 @@
-# Clash Mi 下载官网中文资源分享(2026最新)
+# Clash Mi（和规则相关的用法）
 
-<img alt="Clash Mi 下载官网中文资源分享" src="https://github.com/user-attachments/assets/2bf4dbcc-cbf3-44da-b506-621d2e42574d" />
+<img alt="Clash Mi" src="https://github.com/user-attachments/assets/2bf4dbcc-cbf3-44da-b506-621d2e42574d" />
 
-## 软件简介
+## 定位
 
-Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平台代理客户端。它不仅继承了 Clash 强大的规则分流功能，更通过现代化的前端架构，实现了在 iOS、Android、Windows、macOS 甚至 Apple TV 上的高度一致性体验。其核心理念是简单、强大且全能，完美兼容多种主流订阅格式。
+需要 **iOS** 时再看 **Clash Mi**。电脑已经装了 Clash Verge Rev 的，手机用它贴同一条订阅很常见。 通了再加规则，别一上来就改到起飞。
 
-## 官网下载
+## 去哪下
 
 - [Clash Mi GitHub 下载](https://github.com/KaringX/clashmi/releases)
 - [Clash Mi 官网下载](https://clash-mi.org/clash-mi-download/)
-
-## 订阅节点
-
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clashrules-github.affout.com/yangfanyun/)
-
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clashrules-github.affout.com/jfcloud/)
-
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clashrules-github.affout.com/dageyun/)
-
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clashrules-github.affout.com/totorocloud/)
-
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clashrules-github.affout.com/fatcatcloud/)
-
-
-## 订阅设置
-
-
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clashrules/clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clashrules/clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clashrules/clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clashrules/clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clashrules/clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clashrules/clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clashrules/clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clashrules/clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clashrules/clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clashrules/clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clashrules/clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clashrules/clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clashrules/clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clashrules/clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clashrules/clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clashrules/clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clashrules/clash/wiki/V2rayU) |
-
-## 参考资源
-
 - [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashrules)
 
-*Clash Mi 下载官网中文资源分享*
+## 使用时注意
+
+先保证节点能用，再叠加规则集。改炸了就回退机场原配置，别同时开两个壳抢代理。
+
+## 连通之后再谈规则；订阅可先备着
+
+> 扬帆云：年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。 — [买/续](https://clashrules-github.affout.com/yangfanyun/)
+
+> 疾风云：年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。 — [买/续](https://clashrules-github.affout.com/jfcloud/)
+
+> 大哥云：年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。 — [买/续](https://clashrules-github.affout.com/dageyun/)
+
+> 龙猫云：年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。 — [买/续](https://clashrules-github.affout.com/totorocloud/)
+
+> 肥猫云：年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。 — [买/续](https://clashrules-github.affout.com/fatcatcloud/)
+
+## 另外几页
+
+- [Clash Verge Rev](https://github.com/clashrules/clash/wiki/Clash-Verge-Rev)
+- [FlClash](https://github.com/clashrules/clash/wiki/FlClash)
+
+## 官网
+
+- [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashrules)
