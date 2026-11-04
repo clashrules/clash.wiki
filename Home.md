@@ -1,6 +1,6 @@
-# Clash Verge Rev 改规则：先连通再动手
+# Clash Verge Rev 规则怎么选改法
 
-规则写得再漂亮，壳连不上也白搭。本页默认你已经能用维护中的客户端上网，只是想动 `rules` / `rule-providers` / 分流；还没连通的，先回客户端页把订阅跑绿。
+规则写得再漂亮，客户端连不上也白搭。本页默认你已经能用维护中的客户端上网，只是想动 `rules` / `rule-providers` / 分流；还没连通的，先回客户端页把订阅跑绿。
 
 ## 推荐底座（还在更新）
 
@@ -8,9 +8,9 @@
 - 跨端：[[FlClash|FlClash]]  
 - 安卓：[[Clash-Meta-For-Android|Clash Meta for Android]]  
 - Mac 菜单栏：[[ClashX-Meta|ClashX Meta]]  
-- 其它壳：[[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[Clash-Mi|Clash Mi]] · [[Karing|Karing]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]] · [[V2rayU|V2rayU]]
+- 其它客户端：[[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[Clash-Mi|Clash Mi]] · [[Karing|Karing]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]] · [[V2rayU|V2rayU]]
 
-停更壳不要拿来当规则实验室：[[Clash-for-Windows|Clash for Windows]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[ClashX|ClashX]] —— 内核旧，规则字段都可能对不上。
+停更客户端不要拿来当规则实验室：[[Clash-for-Windows|Clash for Windows]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[ClashX|ClashX]] —— 内核旧，规则字段都可能对不上。
 
 ## 改规则前的最小检查清单
 
@@ -23,7 +23,7 @@
 
 - **把「全局」当银弹**：全局能救命，也会把国内流量白白送出去，延迟和流量一起涨。  
 - **规则越多越快**：匹配有成本；冗余规则集拖更新、拖启动。  
-- **客户端绿 = 规则生效**：有的壳需要手动「重载配置」；改完不重载等于没改。
+- **客户端绿 = 规则生效**：有的客户端需要手动「重载配置」；改完不重载等于没改。
 
 细节点击各客户端页的设置/覆写小节：[[Bettbox|Bettbox]] · [[Clash-Meta-For-Android|Clash Meta for Android]] · [[Clash-Mi|Clash Mi]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Clash-Verge-Rev|Clash Verge Rev]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[Clash-for-Windows|Clash for Windows]] · [[ClashX-Meta|ClashX Meta]] · [[ClashX|ClashX]] · [[FlClash|FlClash]] · [[Karing|Karing]] · [[Sparkle|Sparkle]] · [[Surfboard|Surfboard]] · [[V2rayU|V2rayU]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]]
 
